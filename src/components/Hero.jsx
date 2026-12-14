@@ -40,27 +40,27 @@ const Hero = () => {
         <div className=" bg-[#F5F5F5] rounded-xl">
           <div className="flex items-center gap-2 ">
             <div className="w-20">
-              <img src={Ces} alt="" />
+              <img src={Ces} className="ml-1 mt-1" alt="" />
             </div>
             <a
-              href="https://se.census.gov.in/"
+              href="#"
               target="_blank"
               rel="noopener noreferrer"
             >
-              <button className="text-white w-35 bg-blue-700 p-2 rounded-xl shadow">
-                <h1>Self-Enumeration</h1>
-                <h1>स्व-गणना</h1>
+              <button className="text-white w-35 bg-[#FA6B0F] p-2 rounded-xl shadow">
+                <h1 className="font-bold">Apply Now</h1>
+                <h1 className="font-bold">आवेदन करें </h1>
               </button>
             </a>
-            <Link to="/SelfEnumeration">
-              <button className="text-white h-16 border-2 border-blue-700 p-2 rounded-xl shadow">
-                <h1 className="text-blue-700 font-bold">स्व-गणना प्रक्रिया</h1>
+            <a href="https://cmkamal.up.gov.in/">
+              <button className="text-white h-16 border-2 border-[#FA6B0F] p-2 rounded-xl shadow">
+                <h1 className="text-[#FA6B0F] font-bold">Official portal</h1>
               </button>
-            </Link>
+            </a>
           </div>
           
             <p className="text-red-700 font-bold text-center p-2 text-[13px]">
-            <marquee direction="left" behavior="scroll" scrollamount="5" >स्व-गणना (Self Enumeration) की अवधि : 16 से 30 नवंबर 2026
+            <marquee direction="left" behavior="scroll" scrollamount="5" >आवश्यक सूचना - इस योजना के लिए पंजीकरण दिनांक 15 दिसंबर 2026, पूर्वाह्न 11:30 से प्रारम्भ होगा।
           </marquee></p>
           
         </div>
