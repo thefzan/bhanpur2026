@@ -43,7 +43,7 @@ const Hero = () => {
               <img src={Ces} className="ml-1 mt-1" alt="" />
             </div>
             <a
-              href="#"
+              href="https://cmkamal.up.gov.in/Apply/Aavedan.aspx"
               target="_blank"
               rel="noopener noreferrer"
             >
